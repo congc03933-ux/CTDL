@@ -7,35 +7,35 @@ using namespace std;
 
 static int layThuTuChuCaiViet(const string& ch) {
     static const string bangChuCai[SO_NHOM] = {
-        u8"aA\u00E0\u00C0\u00E1\u00C1\u1EA3\u1EA2\u00E3\u00C3\u1EA1\u1EA0", // 0: a
-        u8"\u0103\u0102\u1EB1\u1EB0\u1EAF\u1EAE\u1EB3\u1EB2\u1EB5\u1EB4\u1EB7\u1EB6", // 1: ă
-        u8"\u00E2\u00C2\u1EA7\u1EA6\u1EA5\u1EA4\u1EA9\u1EA8\u1EAB\u1EAA\u1EAD\u1EAC", // 2: â
-        "bB",                                                                        // 3: b
-        "cC",                                                                        // 4: c
-        "dD",                                                                        // 5: d
-        u8"\u0111\u0110",                                                            // 6: đ
+        u8"aA\u00E0\u00C0\u00E1\u00C1\u1EA3\u1EA2\u00E3\u00C3\u1EA1\u1EA0", //  a
+        u8"\u0103\u0102\u1EB1\u1EB0\u1EAF\u1EAE\u1EB3\u1EB2\u1EB5\u1EB4\u1EB7\u1EB6", //  ă
+        u8"\u00E2\u00C2\u1EA7\u1EA6\u1EA5\u1EA4\u1EA9\u1EA8\u1EAB\u1EAA\u1EAD\u1EAC", //  â
+        "bB",                                                                        //  b
+        "cC",                                                                        //  c
+        "dD",                                                                        //  d
+        u8"\u0111\u0110",                                                            //  đ
         u8"eE\u00E8\u00C8\u00E9\u00C9\u1EBB\u1EBA\u1EBD\u1EBC\u1EB9\u1EB8", // 7: e
-        u8"\u00EA\u00CA\u1EC1\u1EC0\u1EBF\u1EBE\u1EC3\u1EC2\u1EC5\u1EC4\u1EC7\u1EC6", // 8: ê
-        "gG",                                                                        // 9: g
-        "hH",                                                                        // 10: h
-        u8"iI\u00EC\u00CC\u00ED\u00CD\u1EC9\u1EC8\u0129\u0128\u1ECB\u1ECA", // 11: i
-        "kK",                                                                        // 12: k
-        "lL",                                                                        // 13: l
-        "mM",                                                                        // 14: m
-        "nN",                                                                        // 15: n
-        u8"oO\u00F2\u00D2\u00F3\u00D3\u1ECF\u1ECE\u00F5\u00D5\u1ECD\u1ECC", // 16: o
-        u8"\u00F4\u00D4\u1ED3\u1ED2\u1ED1\u1ED0\u1ED5\u1ED4\u1ED7\u1ED6\u1ED9\u1ED8", // 17: ô
-        u8"\u01A1\u01A0\u1EDD\u1EDC\u1EDB\u1EDA\u1EDF\u1EDE\u1EE1\u1EE0\u1EE3\u1EE2", // 18: ơ
-        "pP",                                                                        // 19: p
-        "qQ",                                                                        // 20: q
-        "rR",                                                                        // 21: r
-        "sS",                                                                        // 22: s
-        "tT",                                                                        // 23: t
-        u8"uU\u00F9\u00D9\u00FA\u00DA\u1EE7\u1EE6\u0169\u0168\u1EE5\u1EE4", // 24: u
-        u8"\u01B0\u01AF\u1EEB\u1EEA\u1EE9\u1EE8\u1EED\u1EEC\u1EEF\u1EEE\u1EF1\u1EF0", // 25: ư
-        "vV",                                                                        // 26: v
-        "xX",                                                                        // 27: x
-        u8"yY\u1EF3\u1EF2\u00FD\u00DD\u1EF7\u1EF6\u1EF9\u1EF8\u1EF5\u1EF4"  // 28: y
+        u8"\u00EA\u00CA\u1EC1\u1EC0\u1EBF\u1EBE\u1EC3\u1EC2\u1EC5\u1EC4\u1EC7\u1EC6", //  ê
+        "gG",                                                                        //  g
+        "hH",                                                                        //  h
+        u8"iI\u00EC\u00CC\u00ED\u00CD\u1EC9\u1EC8\u0129\u0128\u1ECB\u1ECA", //  i
+        "kK",                                                                        //  k
+        "lL",                                                                        //  l
+        "mM",                                                                        //  m
+        "nN",                                                                        //  n
+        u8"oO\u00F2\u00D2\u00F3\u00D3\u1ECF\u1ECE\u00F5\u00D5\u1ECD\u1ECC", //  o
+        u8"\u00F4\u00D4\u1ED3\u1ED2\u1ED1\u1ED0\u1ED5\u1ED4\u1ED7\u1ED6\u1ED9\u1ED8", //  ô
+        u8"\u01A1\u01A0\u1EDD\u1EDC\u1EDB\u1EDA\u1EDF\u1EDE\u1EE1\u1EE0\u1EE3\u1EE2", //  ơ
+        "pP",                                                                        // p
+        "qQ",                                                                        //  q
+        "rR",                                                                        //  r
+        "sS",                                                                        // s
+        "tT",                                                                        // t
+        u8"uU\u00F9\u00D9\u00FA\u00DA\u1EE7\u1EE6\u0169\u0168\u1EE5\u1EE4", //  u
+        u8"\u01B0\u01AF\u1EEB\u1EEA\u1EE9\u1EE8\u1EED\u1EEC\u1EEF\u1EEE\u1EF1\u1EF0", // ư
+        "vV",                                                                        // v
+        "xX",                                                                        //  x
+        u8"yY\u1EF3\u1EF2\u00FD\u00DD\u1EF7\u1EF6\u1EF9\u1EF8\u1EF5\u1EF4"  // y
     };
 
     for (int i = 0; i < SO_NHOM; i++) {
